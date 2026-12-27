@@ -1,3 +1,6 @@
+problem:if any item is lost in clg then it is very diff to find it and we are having a fear of being lost 
+soln: this website helps in find the item lost where it is 
+features:blocking from getting into others hand->once if anyone found your object and uploads in website then a otp is generated to the phone no of person who lost by otp verefication 
 # campus-lost-found
 import random
 import streamlit as st
